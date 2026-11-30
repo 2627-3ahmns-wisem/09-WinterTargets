@@ -7,9 +7,11 @@ public class GameManager : MonoBehaviour
     public GameObject parentOfTargets;
     public GameObject winSprite;
     public Text scoreText;
+    public float randomValue;
     
     private int score = 0;
     private bool win = false;
+    public int randomIndex = 1;
 
     private void Start()
     {
@@ -19,6 +21,10 @@ public class GameManager : MonoBehaviour
     private void Update()
     {
         
+        if (score >= 20)
+        {
+            CancelInvoke("Spawn");
+        }
 
         //every shoot (clicking left mouse button) produce a shooting sound.
         if (Input.GetMouseButtonDown(0))
@@ -39,20 +45,39 @@ public class GameManager : MonoBehaviour
 
         Vector2 random2DPosition = new Vector2(randomX, randomY);
 
-         if (targets == null || targets.Length == 0)
-    {
-        Debug.LogError("No targets assigned!");
-        return;
-    }
+        if (targets == null || targets.Length < 3)
+        {
+            Debug.LogError("Please assign 3 targets!");
+            return;
+        }
 
+        randomValue = Random.Range(0f, 100f);
 
-        int randomIndex = Random.Range(0, targets.Length);
-
+        Debug.Log(randomIndex);
         GameObject newTarget = Instantiate(targets[randomIndex], parentOfTargets.transform);
 
-
-        newTarget.transform.localPosition = random2DPosition;
+         // 60% chance for target 1
+        if (randomValue < 60f)
+        {
+            randomIndex = 0;
+        }
+        // 30% chance for target 2
+        else if (randomValue < 90f)
+        {
+            randomIndex = 1;
+        }
+        // 10% chance for target 3
+        else
+        {
+            randomIndex = 2;
+        }
         
+        newTarget.transform.localPosition = random2DPosition;
+        RectTransform parentRect = parentOfTargets.GetComponent<RectTransform>();
+        RectTransform targetRect = newTarget.GetComponent<RectTransform>();
+        
+
+
     }
 
     //is called in the class Target
@@ -65,7 +90,7 @@ public class GameManager : MonoBehaviour
 
         if (score >= 20)
         {
-            CancelInvoke("Spawn");
+            
             win = true;
             winSprite.SetActive(true);
         }
