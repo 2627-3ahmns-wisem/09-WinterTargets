@@ -30,3 +30,9 @@ wenn man das Game startet führt es alle mindest Funktionen aus außer, dass das
   Globale Position (position): Gibt die Position eines Objekts in der gesamten Szene bzw. Welt an.
   Lokale Position (localPosition): Gibt die Position eines Objekts relativ zu seinem übergeordneten Objekt an.
    
+## P05 – Winterliches Design mit Sound und Trefferanimation
+Asset-Quellen und Lizenzhinweise: 
+
+Sound: von Pixabay wo alles lizenzfrei ist shidenbeatsmusic-sound-effect-twinklesparkle-115095
+Bilder: von Googel Bilder pngtree-snowflake-transparent-background-png-image_13446378 -> kann man eine Lizenzzertifikat holen.
+das Hintergrundbild ist von Pinterest 25f37ac390d3747893dd0f2f091fe6d7 
