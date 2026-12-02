@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
@@ -7,24 +9,50 @@ public class GameManager : MonoBehaviour
     public GameObject parentOfTargets;
     public GameObject winSprite;
     public Text scoreText;
+    public Text timerText;
     public float randomValue;
+    public int randomIndex = 0;
+    public GameObject restartButton;
     
     private int score = 0;
     private bool win = false;
-    public int randomIndex = 1;
+    private float timeRemaining = 60f;
+    private bool gameActive = true;
+   
 
     private void Start()
     {
-        InvokeRepeating("Spawn",1f,1f);
+        
+        score = 0;
+        timeRemaining = 60f;
+        gameActive = true;
+
+        scoreText.text = score.ToString();
+        timerText.text = "60";
+
+        winSprite.SetActive(false);
+        restartButton.SetActive(false);
+
+        InvokeRepeating("Spawn", 1f, 1f);
     }
 
     private void Update()
     {
-        
-        if (score >= 20)
+        if (!gameActive)
         {
+            return;
+        }
+        timerText.text = Mathf.CeilToInt(timeRemaining).ToString();
+
+        timeRemaining -= Time.deltaTime;
+
+        if (timeRemaining <= 0)
+        {
+            EndGame();
             CancelInvoke("Spawn");
         }
+
+       
 
         //every shoot (clicking left mouse button) produce a shooting sound.
         if (Input.GetMouseButtonDown(0))
@@ -87,12 +115,27 @@ public class GameManager : MonoBehaviour
         print(score);
 
         scoreText.text = score.ToString();
+        
+         
 
-        if (score >= 20)
-        {
-            
-            win = true;
-            winSprite.SetActive(true);
-        }
+        
+    }
+    private void EndGame()
+    {
+        gameActive = false;
+
+        CancelInvoke("Spawn");
+
+        winSprite.SetActive(true);
+        restartButton.SetActive(true);
+
+        Debug.Log("Spiel beendet! Endstand: " + score);
+    }
+
+    public void RestartGame()
+    {
+       UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex);
+
+
     }
 }

@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: a496752abed054a5bb04ade0ab322f15
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7474047270666999555
+    second: pngtree-snowflake-transparent-background-png-image_13446378_0
+  - first:
+      213: -2886787029042957999
+    second: pngtree-snowflake-transparent-background-png-image_13446378_1
+  - first:
+      213: 4757940127049485194
+    second: pngtree-snowflake-transparent-background-png-image_13446378_2
+  - first:
+      213: 7031312663318963764
+    second: pngtree-snowflake-transparent-background-png-image_13446378_3
+  - first:
+      213: 2825443023013261725
+    second: pngtree-snowflake-transparent-background-png-image_13446378_4
+  - first:
+      213: 7802169009660355858
+    second: pngtree-snowflake-transparent-background-png-image_13446378_5
+  - first:
+      213: 8512942161178989663
+    second: pngtree-snowflake-transparent-background-png-image_13446378_6
+  - first:
+      213: 6303154362047575359
+    second: pngtree-snowflake-transparent-background-png-image_13446378_7
+  - first:
+      213: -6276498932789654698
+    second: pngtree-snowflake-transparent-background-png-image_13446378_8
+  - first:
+      213: 2807899349013373465
+    second: pngtree-snowflake-transparent-background-png-image_13446378_9
+  - first:
+      213: 5949720973475861117
+    second: pngtree-snowflake-transparent-background-png-image_13446378_10
+  - first:
+      213: -6132646472671342865
+    second: pngtree-snowflake-transparent-background-png-image_13446378_11
+  - first:
+      213: -3281653546078579182
+    second: pngtree-snowflake-transparent-background-png-image_13446378_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307959ab46629b760800000000000000
+      internalID: 7474047270666999555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_1
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 122
+        width: 1182
+        height: 972
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15170bfed7210f7d0800000000000000
+      internalID: -2886787029042957999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_2
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b8c5f3659970240800000000000000
+      internalID: 4757940127049485194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_3
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1091
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43625d12d9d349160800000000000000
+      internalID: 7031312663318963764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_4
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91bfc7a57df53720800000000000000
+      internalID: 2825443023013261725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_5
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215ed5a606fd64c60800000000000000
+      internalID: 7802169009660355858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_6
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1091
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f541586cacb042670800000000000000
+      internalID: 8512942161178989663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_7
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 67
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35bc4a2f7d497750800000000000000
+      internalID: 6303154362047575359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 98
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b44f5997565e8a0800000000000000
+      internalID: -6276498932789654698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_9
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 13
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9122efeb499a7f620800000000000000
+      internalID: 2807899349013373465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_10
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 67
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7258b0d3b7a19250800000000000000
+      internalID: 5949720973475861117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_11
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 98
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee4f57768674eaa0800000000000000
+      internalID: -6132646472671342865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-snowflake-transparent-background-png-image_13446378_12
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 13
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216d51e9c793572d0800000000000000
+      internalID: -3281653546078579182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-snowflake-transparent-background-png-image_13446378_0: 7474047270666999555
+      pngtree-snowflake-transparent-background-png-image_13446378_1: -2886787029042957999
+      pngtree-snowflake-transparent-background-png-image_13446378_10: 5949720973475861117
+      pngtree-snowflake-transparent-background-png-image_13446378_11: -6132646472671342865
+      pngtree-snowflake-transparent-background-png-image_13446378_12: -3281653546078579182
+      pngtree-snowflake-transparent-background-png-image_13446378_2: 4757940127049485194
+      pngtree-snowflake-transparent-background-png-image_13446378_3: 7031312663318963764
+      pngtree-snowflake-transparent-background-png-image_13446378_4: 2825443023013261725
+      pngtree-snowflake-transparent-background-png-image_13446378_5: 7802169009660355858
+      pngtree-snowflake-transparent-background-png-image_13446378_6: 8512942161178989663
+      pngtree-snowflake-transparent-background-png-image_13446378_7: 6303154362047575359
+      pngtree-snowflake-transparent-background-png-image_13446378_8: -6276498932789654698
+      pngtree-snowflake-transparent-background-png-image_13446378_9: 2807899349013373465
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

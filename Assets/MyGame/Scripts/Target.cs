@@ -9,6 +9,7 @@ public class Target : MonoBehaviour
     private bool isMoving = false;
     public float minX = -365f;
     public float maxX = 365f;
+    public GameObject hitEffect;
 
     private void Start()
     {
@@ -49,6 +50,10 @@ public class Target : MonoBehaviour
     {
         //call the IncrementScore() method from the GameManager Script
         gameManager.IncrementScore(points);
+
+        GameObject effect = Instantiate(hitEffect,transform.position,Quaternion.identity);
+        Destroy(effect, 1f);
+
         Destroy(gameObject);
     }
 }
