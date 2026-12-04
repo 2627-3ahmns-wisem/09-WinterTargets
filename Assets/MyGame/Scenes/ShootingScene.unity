@@ -213,7 +213,6 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 958871935}
   - {fileID: 1336116136}
   - {fileID: 821733795}
   - {fileID: 807443691}
@@ -1004,12 +1003,12 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 958871934}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 90}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 4620095}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -1123,7 +1122,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   targets:
   - {fileID: 2642162348712151375, guid: 8dbae4491ce3c4d0e9f569ef79028d92, type: 3}
-  - {fileID: 3348885321300761994, guid: 6b0d27e642d714a1fa9804c93c89a763, type: 3}
+  - {fileID: 2109445412181561459, guid: 8eae9ec2e64db44da8b5e86f34dcfde0, type: 3}
   - {fileID: 7269525452522187253, guid: 4789a4d6423d6448b9a77036c2b79463, type: 3}
   parentOfTargets: {fileID: 958871934}
   winSprite: {fileID: 73667832}
@@ -1249,6 +1248,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 519420032}
+  - {fileID: 958871935}
   - {fileID: 4620095}
   - {fileID: 940296226}
   - {fileID: 1945834112}

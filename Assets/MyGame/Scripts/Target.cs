@@ -51,7 +51,7 @@ public class Target : MonoBehaviour
         //call the IncrementScore() method from the GameManager Script
         gameManager.IncrementScore(points);
 
-        GameObject effect = Instantiate(hitEffect,transform.position,Quaternion.identity);
+        GameObject effect = Instantiate(hitEffect);
         Destroy(effect, 1f);
 
         Destroy(gameObject);
